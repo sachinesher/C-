@@ -1,0 +1,32 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp14
+{
+    internal class Program
+    {
+        public static int Calfactorial(int number)
+        {
+            int Calfactorial = 1;
+
+            for (int i = 1; i <= number; i++) 
+            {
+                Calfactorial *= i;
+            }
+            return Calfactorial;
+        }
+        static void Main(string[] args)
+        {
+            Console.Write("Enter Value: ");
+
+            int number = Convert.ToInt32(Console.ReadLine());
+
+            int result = Calfactorial(number);
+            Console.WriteLine("Factorial is: " + result);
+
+        }
+    }
+}
